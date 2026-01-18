@@ -52,9 +52,9 @@ const WhyChooseUs = () => {
           />
         </svg>
       ),
-      title: "Expert Team",
+      title: "Expert Developers",
       description:
-        "Certified cybersecurity professionals with years of industry experience and proven track records.",
+        "Skilled web developers with years of industry experience and proven track records in modern web technologies.",
       color: "from-blue-600 to-blue-800",
     },
     {
@@ -69,13 +69,13 @@ const WhyChooseUs = () => {
             strokeLinecap="round"
             strokeLinejoin="round"
             strokeWidth={2}
-            d="M13 10V3L4 14h7v7l9-11h-7z"
+            d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"
           />
         </svg>
       ),
-      title: "24/7 Monitoring",
+      title: "Mobile-First Design",
       description:
-        "Round-the-clock surveillance and rapid response to ensure your systems are always protected.",
+        "Responsive designs that work flawlessly across all devices and screen sizes, ensuring optimal user experience.",
       color: "from-blue-700 to-blue-900",
     },
     {
@@ -117,7 +117,7 @@ const WhyChooseUs = () => {
       ),
       title: "Proven Results",
       description:
-        "99.9% success rate in preventing security breaches and protecting client data.",
+        "100% client satisfaction rate with websites and applications that drive measurable business growth and engagement.",
       color: "from-blue-600 to-blue-800",
     },
     {
@@ -132,13 +132,13 @@ const WhyChooseUs = () => {
             strokeLinecap="round"
             strokeLinejoin="round"
             strokeWidth={2}
-            d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"
+            d="M13 10V3L4 14h7v7l9-11h-7z"
           />
         </svg>
       ),
-      title: "Industry Compliance",
+      title: "Fast Delivery",
       description:
-        "Full compliance with GDPR, HIPAA, SOC 2, and other industry standards and regulations.",
+        "Efficient development process with transparent communication and on-time delivery of projects.",
       color: "from-blue-700 to-blue-900",
     },
     {
@@ -180,14 +180,14 @@ const WhyChooseUs = () => {
             </p>
           </div>
           <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-blue-900 text-center mb-4">
-            Trusted by Industry
+            Trusted by Businesses
             <span className="block text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-blue-900">
-              Leaders Worldwide
+              Across Industries
             </span>
           </h2>
           <p className="text-gray-600 text-center max-w-2xl text-lg">
-            We combine cutting-edge technology with expert knowledge to deliver
-            unmatched cybersecurity solutions that protect your business.
+            We combine cutting-edge web technologies with expert craftsmanship to deliver
+            exceptional websites and web applications that drive your business success.
           </p>
         </div>
 
@@ -242,15 +242,15 @@ const WhyChooseUs = () => {
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
             <div className="text-center">
               <div className="text-4xl md:text-5xl font-bold text-blue-900 mb-2">
-                100+
+                50+
               </div>
               <div className="text-sm text-gray-600 font-medium">
-                Happy Clients
+                Websites Built
               </div>
             </div>
             <div className="text-center">
               <div className="text-4xl md:text-5xl font-bold text-blue-900 mb-2">
-                10+
+                5+
               </div>
               <div className="text-sm text-gray-600 font-medium">
                 Years Experience
@@ -258,18 +258,18 @@ const WhyChooseUs = () => {
             </div>
             <div className="text-center">
               <div className="text-4xl md:text-5xl font-bold text-blue-900 mb-2">
-                99.9%
+                100%
               </div>
               <div className="text-sm text-gray-600 font-medium">
-                Uptime Guarantee
+                Client Satisfaction
               </div>
             </div>
             <div className="text-center">
               <div className="text-4xl md:text-5xl font-bold text-blue-900 mb-2">
-                24/7
+                50+
               </div>
               <div className="text-sm text-gray-600 font-medium">
-                Support Available
+                Web Apps Delivered
               </div>
             </div>
           </div>
@@ -291,18 +291,18 @@ const WhyChooseUs = () => {
 
           <div className="relative z-10">
             <h3 className="text-3xl md:text-4xl font-bold text-white mb-4">
-              Ready to Secure Your Business?
+              Ready to Build Your Website?
             </h3>
             <p className="text-blue-100 text-lg mb-8 max-w-2xl mx-auto">
-              Join hundreds of companies that trust us to protect their digital
-              assets. Get started with a free security assessment today.
+              Join hundreds of businesses that trust us to build their digital
+              presence. Get started with a free consultation today.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <button className="px-8 py-4 bg-white text-blue-900 font-semibold rounded-lg hover:bg-blue-50 hover:scale-105 transition-all duration-300 shadow-lg">
-                Get Free Assessment
+                Get Free Consultation
               </button>
               <button className="px-8 py-4 bg-white/10 backdrop-blur-sm text-white font-semibold rounded-lg hover:bg-white/20 border border-white/30 transition-all duration-300">
-                Contact Sales
+                View Portfolio
               </button>
             </div>
           </div>

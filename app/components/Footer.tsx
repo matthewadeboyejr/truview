@@ -5,12 +5,12 @@ const Footer = () => {
   const currentYear = new Date().getFullYear();
 
   const services = [
-    { name: "Computer Security", href: "/services" },
-    { name: "QA Testing", href: "/services" },
-    { name: "Penetration Testing", href: "/services" },
-    { name: "Vulnerability Assessment", href: "/services" },
-    { name: "Cybersecurity Consulting", href: "/services" },
-    { name: "Data Recovery", href: "/services" },
+    { name: "Custom Website Development", href: "/services" },
+    { name: "Web Application Development", href: "/services" },
+    { name: "E-commerce Solutions", href: "/services" },
+    { name: "Responsive Web Design", href: "/services" },
+    { name: "Web Maintenance & Support", href: "/services" },
+    { name: "Digital Transformation", href: "/services" },
   ];
 
   const company = [
@@ -88,11 +88,10 @@ const Footer = () => {
                   />
                 </svg>
               </div>
-              <span className="text-2xl font-bold text-white">Megastone</span>
+              <span className="text-2xl font-bold text-white">Truview Digitals</span>
             </Link>
             <p className="text-blue-100 mb-6 leading-relaxed max-w-md">
-              Protecting businesses from cyber threats with cutting-edge
-              security solutions. Your trusted partner in cybersecurity.
+              Building modern websites and web applications for businesses. Your trusted partner in web and web-app development.
             </p>
             <div className="flex gap-4">
               {socialLinks.map((social) => (
@@ -147,7 +146,7 @@ const Footer = () => {
         <div className="mt-12 pt-8 border-t border-white/10">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
             <p className="text-blue-200 text-sm">
-              © {currentYear} Megastone. All rights reserved.
+              © {currentYear} Truview Digitals. All rights reserved.
             </p>
             <div className="flex flex-wrap gap-6 text-sm">
               <Link

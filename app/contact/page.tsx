@@ -48,8 +48,8 @@ export default function ContactPage() {
         </svg>
       ),
       title: "Email",
-      content: "info@megastone.com",
-      link: "mailto:info@megastone.com",
+      content: "info@truviewdigitals.com",
+      link: "mailto:info@truviewdigitals.com",
     },
     {
       icon: (
@@ -118,7 +118,7 @@ export default function ContactPage() {
             Get In Touch
           </h1>
           <p className="text-xl md:text-2xl text-blue-100">
-            Let's discuss how we can protect your business
+            Let's discuss how we can build your website or web application
           </p>
         </div>
       </section>
@@ -229,18 +229,18 @@ export default function ContactPage() {
                     className="w-full px-4 py-3 border-2 border-blue-100 rounded-lg focus:border-blue-500 focus:outline-none transition-colors"
                   >
                     <option value="">Select a service</option>
-                    <option value="computer-security">Computer Security</option>
-                    <option value="qa-testing">
-                      Software Quality Assurance Testing
+                    <option value="website-development">Custom Website Development</option>
+                    <option value="web-app-development">
+                      Web Application Development
                     </option>
-                    <option value="penetration-testing">
-                      Penetration Testing
+                    <option value="ecommerce-solutions">
+                      E-commerce Solutions
                     </option>
-                    <option value="vulnerability-assessment">
-                      Vulnerability Assessment
+                    <option value="responsive-design">
+                      Responsive Web Design
                     </option>
-                    <option value="consulting">Cybersecurity Consulting</option>
-                    <option value="data-recovery">Data Recovery</option>
+                    <option value="web-maintenance">Web Maintenance & Support</option>
+                    <option value="digital-transformation">Digital Transformation</option>
                     <option value="other">Other</option>
                   </select>
                 </div>
@@ -260,7 +260,7 @@ export default function ContactPage() {
                     value={formData.message}
                     onChange={handleChange}
                     className="w-full px-4 py-3 border-2 border-blue-100 rounded-lg focus:border-blue-500 focus:outline-none transition-colors resize-none"
-                    placeholder="Tell us about your security needs..."
+                    placeholder="Tell us about your web development needs..."
                   ></textarea>
                 </div>
 
@@ -335,7 +335,7 @@ export default function ContactPage() {
                         />
                       </svg>
                       <span className="font-semibold">
-                        24/7 Emergency Support Available
+                        Quick Response Time Guaranteed
                       </span>
                     </div>
                   </div>

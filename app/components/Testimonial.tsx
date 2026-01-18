@@ -25,46 +25,41 @@ const Testimonial = () => {
     },
   };
   const featuredTestimonial = {
-    name: "Sarah Johnson",
     position: "Chief Technology Officer",
-    company: "TechCorp Industries",
-    image: "SJ",
+    company: "drinkwithstyle",
+    image: "DWS",
     rating: 5,
-    text: "Megastone transformed our security infrastructure completely. Their team's expertise and round-the-clock monitoring gave us complete peace of mind. We've had zero breaches since implementation, and their proactive approach has saved us from potential threats we didn't even know existed.",
+    text: "Truview Digitals transformed our digital presence completely. Their team's expertise in web development and attention to detail gave us a stunning website that truly represents our brand. Our online traffic and engagement have increased significantly since the launch, and their ongoing support has been exceptional.",
   };
 
   const testimonials = [
     {
-      name: "Michael Chen",
-      position: "Security Director",
-      company: "Global Finance Ltd",
-      image: "MC",
+      position: "Marketing Director",
+      company: "eikonimmigration",
+      image: "EI",
       rating: 5,
-      text: "Outstanding service and support. The penetration testing revealed vulnerabilities we didn't know existed.",
+      text: "Outstanding web application development. They built a custom platform that streamlined our entire workflow and improved efficiency by 40%.",
     },
     {
-      name: "Emily Rodriguez",
-      position: "IT Manager",
-      company: "Healthcare Solutions",
-      image: "ER",
+      position: "Business Owner",
+      company: "cobourg clinic",
+      image: "CC",
       rating: 5,
-      text: "The compliance support was exceptional. They helped us achieve HIPAA and SOC 2 compliance seamlessly.",
+      text: "The responsive website they created looks beautiful on all devices. Our patient engagement has increased dramatically since the new site launched.",
     },
     {
-      name: "David Thompson",
       position: "CEO",
-      company: "StartupHub Inc",
-      image: "DT",
+      company: "eikon computers",
+      image: "EC",
       rating: 5,
-      text: "As a growing startup, we needed cost-effective security solutions. Megastone delivered exactly that.",
+      text: "As a growing startup, we needed a professional web presence. Truview Digitals delivered exactly that with a modern, fast, and user-friendly website.",
     },
     {
-      name: "Lisa Anderson",
       position: "Operations Director",
-      company: "E-Commerce Plus",
-      image: "LA",
+      company: "drinkwithstyle",
+      image: "DWS",
       rating: 5,
-      text: "Their response time is incredible. When we had a security concern, they were on it immediately.",
+      text: "Their e-commerce solution is incredible. Our online sales have doubled, and the platform is intuitive for both our team and customers.",
     },
   ];
 
@@ -103,9 +98,9 @@ const Testimonial = () => {
             </p>
           </div>
           <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-blue-900 text-center mb-4">
-            Trusted by Industry
+            Trusted by Businesses
             <span className="block text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-blue-900">
-              Leaders Worldwide
+              Across Industries
             </span>
           </h2>
         </div>
@@ -159,9 +154,6 @@ const Testimonial = () => {
                   {featuredTestimonial.image}
                 </div>
                 <div>
-                  <div className="text-xl font-bold text-white">
-                    {featuredTestimonial.name}
-                  </div>
                   <div className="text-blue-100 text-sm">
                     {featuredTestimonial.position}
                   </div>
@@ -221,9 +213,6 @@ const Testimonial = () => {
                 </p>
 
                 <div>
-                  <div className="font-bold text-blue-900 text-lg">
-                    {testimonial.name}
-                  </div>
                   <div className="text-gray-600">
                     {testimonial.position} • {testimonial.company}
                   </div>
@@ -237,16 +226,14 @@ const Testimonial = () => {
         <div className="mt-20 pt-12 border-t-2 border-blue-200">
           <div className="text-center mb-12">
             <p className="text-sm font-semibold text-gray-600 uppercase tracking-wider mb-8">
-              Trusted By Industry Leaders
+              Trusted By Growing Businesses
             </p>
             <div className="flex flex-wrap justify-center items-center gap-8 md:gap-12">
               {[
-                "TechCorp Industries",
-                "Global Finance Ltd",
-                "Healthcare Solutions",
-                "Enterprise Systems",
-                "E-Commerce Plus",
-                "StartupHub Inc",
+                "drinkwithstyle",
+                "eikonimmigration",
+                "eikon computers",
+                "cobourg clinic",
               ].map((company, index) => (
                 <div
                   key={index}

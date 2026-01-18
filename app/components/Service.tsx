@@ -64,17 +64,16 @@ const Service = () => {
             className="text-4xl md:text-5xl lg:text-6xl font-bold text-blue-900 text-center mb-4"
             variants={itemVariants}
           >
-            Cyber Security
+            Web Development
             <span className="block text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-blue-900">
-              Solutions
+              Services
             </span>
           </motion.h2>
           <motion.p
             className="text-gray-600 text-center max-w-2xl"
             variants={itemVariants}
           >
-            Comprehensive security services designed to protect your digital
-            infrastructure
+            Comprehensive web development services designed to build and enhance your digital presence
           </motion.p>
         </motion.div>
 
@@ -128,13 +127,10 @@ const Service = () => {
             </div>
             <div className="relative z-10">
               <h3 className="text-2xl font-bold text-white mb-4 group-hover:text-blue-200 transition-colors">
-                Computer Security
+                Custom Website Development
               </h3>
               <p className="text-blue-100 text-sm mb-6 leading-relaxed">
-                Protect your devices and systems from cyber threats with
-                comprehensive security solutions. We implement advanced
-                encryption, firewall protection, and real-time monitoring to
-                safeguard your digital assets.
+                Build a stunning, responsive website tailored to your business needs. We create modern, user-friendly websites with clean design, fast performance, and seamless user experience that reflects your brand identity.
               </p>
               <button className="w-full bg-white/10 backdrop-blur-sm hover:bg-white text-white hover:text-blue-900 font-semibold py-3 px-6 rounded-lg transition-all duration-300 border border-white/20 hover:border-white">
                 Learn More →
@@ -198,13 +194,10 @@ const Service = () => {
             </div>
             <div className="relative z-10">
               <h3 className="text-2xl font-bold text-blue-900 mb-4 group-hover:text-blue-700 transition-colors">
-                Software Quality Assurance Testing
+                Web Application Development
               </h3>
               <p className="text-gray-600 text-sm mb-6 leading-relaxed">
-                Ensure your software meets the highest quality standards with
-                our comprehensive testing services. We perform functional,
-                performance, and security testing to deliver reliable
-                applications.
+                Develop powerful, scalable web applications that solve business challenges. We build custom web apps with modern frameworks, robust architecture, and intuitive interfaces that drive efficiency and growth.
               </p>
               <button className="w-full bg-gradient-to-r from-blue-600 to-blue-800 hover:from-blue-700 hover:to-blue-900 text-white font-semibold py-3 px-6 rounded-lg transition-all duration-300 shadow-lg hover:shadow-xl">
                 Learn More →
@@ -266,12 +259,10 @@ const Service = () => {
             </div>
             <div className="relative z-10">
               <h3 className="text-2xl font-bold text-white mb-4 group-hover:text-blue-200 transition-colors">
-                Penetration Testing
+                E-commerce Solutions
               </h3>
               <p className="text-blue-100 text-sm mb-6 leading-relaxed">
-                Identify and address security vulnerabilities before attackers
-                can exploit them. Our expert team simulates real-world attacks
-                to test your defenses and provide actionable recommendations.
+                Launch your online store with a fully-featured e-commerce platform. We develop secure, user-friendly shopping experiences with payment integration, inventory management, and seamless checkout processes.
               </p>
               <button className="w-full bg-white/10 backdrop-blur-sm hover:bg-white text-white hover:text-blue-900 font-semibold py-3 px-6 rounded-lg transition-all duration-300 border border-white/20 hover:border-white">
                 Learn More →
@@ -303,72 +294,62 @@ const Service = () => {
               <div className="flex animate-scroll gap-8">
                 <span className="text-white font-bold text-lg whitespace-nowrap flex items-center gap-2">
                   <span className="w-2 h-2 bg-blue-400 rounded-full"></span>
-                  Cybersecurity
+                  Website Development
                 </span>
                 <span className="text-blue-300 text-xl">•</span>
                 <span className="text-white font-bold text-lg whitespace-nowrap flex items-center gap-2">
                   <span className="w-2 h-2 bg-blue-400 rounded-full"></span>
-                  Software Quality Assurance Testing
+                  Web Application Development
                 </span>
                 <span className="text-blue-300 text-xl">•</span>
                 <span className="text-white font-bold text-lg whitespace-nowrap flex items-center gap-2">
                   <span className="w-2 h-2 bg-blue-400 rounded-full"></span>
-                  Vulnerability Assessment
+                  E-commerce Development
                 </span>
                 <span className="text-blue-300 text-xl">•</span>
                 <span className="text-white font-bold text-lg whitespace-nowrap flex items-center gap-2">
                   <span className="w-2 h-2 bg-blue-400 rounded-full"></span>
-                  Online Risk Assessment
+                  Responsive Web Design
                 </span>
                 <span className="text-blue-300 text-xl">•</span>
                 <span className="text-white font-bold text-lg whitespace-nowrap flex items-center gap-2">
                   <span className="w-2 h-2 bg-blue-400 rounded-full"></span>
-                  Cybersecurity Consulting
+                  Web Maintenance
                 </span>
                 <span className="text-blue-300 text-xl">•</span>
                 <span className="text-white font-bold text-lg whitespace-nowrap flex items-center gap-2">
                   <span className="w-2 h-2 bg-blue-400 rounded-full"></span>
-                  Cybersecurity Training
+                  Digital Transformation
                 </span>
                 <span className="text-blue-300 text-xl">•</span>
                 <span className="text-white font-bold text-lg whitespace-nowrap flex items-center gap-2">
                   <span className="w-2 h-2 bg-blue-400 rounded-full"></span>
-                  Data Recovery
+                  Website Development
                 </span>
                 <span className="text-blue-300 text-xl">•</span>
                 <span className="text-white font-bold text-lg whitespace-nowrap flex items-center gap-2">
                   <span className="w-2 h-2 bg-blue-400 rounded-full"></span>
-                  Cybersecurity
+                  Web Application Development
                 </span>
                 <span className="text-blue-300 text-xl">•</span>
                 <span className="text-white font-bold text-lg whitespace-nowrap flex items-center gap-2">
                   <span className="w-2 h-2 bg-blue-400 rounded-full"></span>
-                  Software Quality Assurance Testing
+                  E-commerce Development
                 </span>
                 <span className="text-blue-300 text-xl">•</span>
                 <span className="text-white font-bold text-lg whitespace-nowrap flex items-center gap-2">
                   <span className="w-2 h-2 bg-blue-400 rounded-full"></span>
-                  Vulnerability Assessment
+                  Responsive Web Design
                 </span>
                 <span className="text-blue-300 text-xl">•</span>
                 <span className="text-white font-bold text-lg whitespace-nowrap flex items-center gap-2">
                   <span className="w-2 h-2 bg-blue-400 rounded-full"></span>
-                  Online Risk Assessment
+                  Web Maintenance
                 </span>
                 <span className="text-blue-300 text-xl">•</span>
                 <span className="text-white font-bold text-lg whitespace-nowrap flex items-center gap-2">
                   <span className="w-2 h-2 bg-blue-400 rounded-full"></span>
-                  Cybersecurity Consulting
-                </span>
-                <span className="text-blue-300 text-xl">•</span>
-                <span className="text-white font-bold text-lg whitespace-nowrap flex items-center gap-2">
-                  <span className="w-2 h-2 bg-blue-400 rounded-full"></span>
-                  Cybersecurity Training
-                </span>
-                <span className="text-blue-300 text-xl">•</span>
-                <span className="text-white font-bold text-lg whitespace-nowrap flex items-center gap-2">
-                  <span className="w-2 h-2 bg-blue-400 rounded-full"></span>
-                  Data Recovery
+                  Digital Transformation
                 </span>
               </div>
             </div>

@@ -60,7 +60,7 @@ const Header = () => {
                 </svg>
               </div>
               <span className="text-2xl font-bold text-blue-900 group-hover:text-blue-700 transition-colors">
-                Megastone
+                Truview Digitals
               </span>
             </Link>
           </motion.div>

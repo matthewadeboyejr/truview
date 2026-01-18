@@ -55,16 +55,14 @@ const About = () => {
 
             <div className="space-y-4 text-gray-700 leading-relaxed">
               <p className="text-lg">
-                At Megastone, we are a team of dedicated cybersecurity experts
-                committed to safeguarding your business from evolving digital
-                threats. With years of experience in the industry, we understand
-                that security is not just a service—it's a partnership.
+                At Truview Digitals, we are a team of dedicated web developers
+                committed to building exceptional digital experiences for your business. With years of experience in web and web-app development, we understand
+                that your online presence is not just a website—it's your digital identity.
               </p>
               <p>
-                Our mission is to provide cutting-edge security solutions that
-                protect your assets, ensure compliance, and give you peace of
-                mind. We combine advanced technology with expert knowledge to
-                deliver comprehensive protection tailored to your unique needs.
+                Our mission is to provide cutting-edge web solutions that
+                elevate your brand, engage your customers, and drive your business growth. We combine modern technology with expert craftsmanship to
+                deliver websites and web applications tailored to your unique needs.
               </p>
             </div>
 
@@ -72,21 +70,21 @@ const About = () => {
             <div className="grid grid-cols-3 gap-6 pt-6 border-t border-gray-200">
               <div>
                 <div className="text-3xl md:text-4xl font-bold text-blue-900 mb-1">
-                  500+
+                  50+
                 </div>
-                <div className="text-sm text-gray-600">Clients Protected</div>
+                <div className="text-sm text-gray-600">Websites Built</div>
               </div>
               <div>
                 <div className="text-3xl md:text-4xl font-bold text-blue-900 mb-1">
-                  10+
+                  5+
                 </div>
                 <div className="text-sm text-gray-600">Years Experience</div>
               </div>
               <div>
                 <div className="text-3xl md:text-4xl font-bold text-blue-900 mb-1">
-                  99.9%
+                  100%
                 </div>
-                <div className="text-sm text-gray-600">Uptime Guarantee</div>
+                <div className="text-sm text-gray-600">Client Satisfaction</div>
               </div>
             </div>
           </motion.div>
@@ -122,10 +120,10 @@ const About = () => {
                     </div>
                     <div>
                       <div className="text-white font-semibold">
-                        Expert Team
+                        Expert Developers
                       </div>
                       <div className="text-white/80 text-sm">
-                        Certified Professionals
+                        Skilled Professionals
                       </div>
                     </div>
                   </div>
@@ -142,16 +140,16 @@ const About = () => {
                           strokeLinecap="round"
                           strokeLinejoin="round"
                           strokeWidth={2}
-                          d="M13 10V3L4 14h7v7l9-11h-7z"
+                          d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"
                         />
                       </svg>
                     </div>
                     <div>
                       <div className="text-white font-semibold">
-                        24/7 Monitoring
+                        Modern Technologies
                       </div>
                       <div className="text-white/80 text-sm">
-                        Round-the-Clock Protection
+                        Latest Web Technologies
                       </div>
                     </div>
                   </div>
@@ -174,7 +172,7 @@ const About = () => {
                     </div>
                     <div>
                       <div className="text-white font-semibold">
-                        Cost-Effective
+                        Value-Driven
                       </div>
                       <div className="text-white/80 text-sm">
                         Competitive Pricing
@@ -214,10 +212,10 @@ const About = () => {
           <div className="flex flex-col md:flex-row items-center justify-between gap-6">
             <div>
               <h3 className="text-2xl font-bold text-blue-900 mb-2">
-                Ready to Secure Your Business?
+                Ready to Transform Your Digital Presence?
               </h3>
               <p className="text-gray-600">
-                Let's discuss how we can protect your digital assets today.
+                Let's discuss how we can build your website or web application today.
               </p>
             </div>
             <button className="px-8 py-3 bg-gradient-to-r from-blue-600 to-blue-900 text-white font-semibold rounded-lg hover:shadow-lg hover:scale-105 transition-all duration-300 whitespace-nowrap">

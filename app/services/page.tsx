@@ -4,15 +4,15 @@ import Link from "next/link";
 export default function ServicesPage() {
   const services = [
     {
-      title: "Computer Security",
+      title: "Custom Website Development",
       description:
-        "Comprehensive protection for your devices and systems with advanced encryption, firewall protection, and real-time monitoring.",
+        "Build a stunning, responsive website tailored to your business needs. We create modern, user-friendly websites with clean design and seamless user experience.",
       features: [
-        "Advanced encryption protocols",
-        "Firewall configuration & management",
-        "Real-time threat monitoring",
-        "Endpoint protection",
-        "Security audits & assessments",
+        "Responsive web design",
+        "SEO optimization",
+        "Fast loading performance",
+        "Mobile-friendly interface",
+        "Content management system",
       ],
       icon: (
         <svg
@@ -25,22 +25,22 @@ export default function ServicesPage() {
             strokeLinecap="round"
             strokeLinejoin="round"
             strokeWidth={2}
-            d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
+            d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"
           />
         </svg>
       ),
       color: "from-blue-600 to-blue-800",
     },
     {
-      title: "Software Quality Assurance Testing",
+      title: "Web Application Development",
       description:
-        "Ensure your software meets the highest quality standards with comprehensive testing services including functional, performance, and security testing.",
+        "Develop powerful, scalable web applications that solve business challenges. We build custom web apps with modern frameworks and robust architecture.",
       features: [
-        "Functional testing",
-        "Performance testing",
-        "Security testing",
-        "Automated testing solutions",
-        "Bug tracking & reporting",
+        "Custom web applications",
+        "API development & integration",
+        "Database design & management",
+        "User authentication systems",
+        "Scalable architecture",
       ],
       icon: (
         <svg
@@ -53,22 +53,22 @@ export default function ServicesPage() {
             strokeLinecap="round"
             strokeLinejoin="round"
             strokeWidth={2}
-            d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"
+            d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"
           />
         </svg>
       ),
       color: "from-blue-500 to-blue-700",
     },
     {
-      title: "Penetration Testing",
+      title: "E-commerce Solutions",
       description:
-        "Identify and address security vulnerabilities before attackers can exploit them. Our expert team simulates real-world attacks to test your defenses.",
+        "Launch your online store with a fully-featured e-commerce platform. We develop secure, user-friendly shopping experiences with payment integration and inventory management.",
       features: [
-        "Network penetration testing",
-        "Web application testing",
-        "Social engineering assessments",
-        "Wireless security testing",
-        "Detailed vulnerability reports",
+        "Shopping cart functionality",
+        "Payment gateway integration",
+        "Inventory management",
+        "Order processing system",
+        "Secure checkout process",
       ],
       icon: (
         <svg
@@ -81,22 +81,22 @@ export default function ServicesPage() {
             strokeLinecap="round"
             strokeLinejoin="round"
             strokeWidth={2}
-            d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"
+            d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"
           />
         </svg>
       ),
       color: "from-blue-700 to-blue-900",
     },
     {
-      title: "Vulnerability Assessment",
+      title: "Responsive Web Design",
       description:
-        "Comprehensive analysis of your systems to identify potential security weaknesses and provide actionable recommendations.",
+        "Create beautiful, mobile-first designs that look perfect on all devices. We ensure your website provides an optimal viewing experience across desktops, tablets, and smartphones.",
       features: [
-        "Automated vulnerability scanning",
-        "Manual security reviews",
-        "Risk prioritization",
-        "Remediation guidance",
-        "Compliance validation",
+        "Mobile-first approach",
+        "Cross-browser compatibility",
+        "Touch-friendly interface",
+        "Flexible layouts",
+        "Optimized images & media",
       ],
       icon: (
         <svg
@@ -109,22 +109,22 @@ export default function ServicesPage() {
             strokeLinecap="round"
             strokeLinejoin="round"
             strokeWidth={2}
-            d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"
+            d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"
           />
         </svg>
       ),
       color: "from-blue-600 to-blue-800",
     },
     {
-      title: "Cybersecurity Consulting",
+      title: "Web Maintenance & Support",
       description:
-        "Expert guidance to develop and implement comprehensive cybersecurity strategies tailored to your business needs.",
+        "Keep your website running smoothly with ongoing maintenance and support services. We provide updates, backups, security patches, and technical assistance.",
       features: [
-        "Security strategy development",
-        "Policy & procedure creation",
-        "Risk management consulting",
-        "Security architecture design",
-        "Incident response planning",
+        "Regular updates & backups",
+        "Security monitoring",
+        "Performance optimization",
+        "Bug fixes & troubleshooting",
+        "Technical support",
       ],
       icon: (
         <svg
@@ -137,22 +137,28 @@ export default function ServicesPage() {
             strokeLinecap="round"
             strokeLinejoin="round"
             strokeWidth={2}
-            d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"
+            d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"
+          />
+          <path
+            strokeLinecap="round"
+            strokeLinejoin="round"
+            strokeWidth={2}
+            d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"
           />
         </svg>
       ),
       color: "from-blue-500 to-blue-700",
     },
     {
-      title: "Data Recovery",
+      title: "Digital Transformation",
       description:
-        "Rapid and reliable data recovery services to restore your critical information after security incidents or system failures.",
+        "Transform your business processes with custom digital solutions. We help modernize your operations with web-based systems that improve efficiency and productivity.",
       features: [
-        "Emergency data recovery",
-        "Backup & restoration services",
-        "Forensic data analysis",
-        "Disaster recovery planning",
-        "24/7 recovery support",
+        "Process automation",
+        "Workflow optimization",
+        "Digital strategy consulting",
+        "Legacy system integration",
+        "Business intelligence tools",
       ],
       icon: (
         <svg
@@ -165,7 +171,7 @@ export default function ServicesPage() {
             strokeLinecap="round"
             strokeLinejoin="round"
             strokeWidth={2}
-            d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4m0 5c0 2.21-3.582 4-8 4s-8-1.79-8-4"
+            d="M13 10V3L4 14h7v7l9-11h-7z"
           />
         </svg>
       ),
@@ -192,8 +198,7 @@ export default function ServicesPage() {
             Our Services
           </h1>
           <p className="text-xl md:text-2xl text-blue-100">
-            Comprehensive cybersecurity solutions tailored to protect your
-            business
+            Comprehensive web development solutions tailored to build and enhance your digital presence
           </p>
         </div>
       </section>
@@ -206,10 +211,10 @@ export default function ServicesPage() {
               What We Offer
             </span>
             <h2 className="text-4xl md:text-5xl font-bold text-blue-900 mb-4">
-              Complete Security Solutions
+              Complete Web Development Solutions
             </h2>
             <p className="text-gray-600 text-lg max-w-2xl mx-auto">
-              From prevention to recovery, we provide end-to-end cybersecurity
+              From design to deployment, we provide end-to-end web development
               services
             </p>
           </div>
@@ -277,14 +282,14 @@ export default function ServicesPage() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             {[
-              "Cybersecurity Training",
-              "Online Risk Assessment",
-              "Compliance Auditing",
-              "Security Awareness Programs",
-              "Incident Response",
-              "Forensic Analysis",
-              "Security Architecture",
-              "Managed Security Services",
+              "UI/UX Design",
+              "Progressive Web Apps",
+              "WordPress Development",
+              "Shopify Development",
+              "Website Redesign",
+              "Landing Pages",
+              "Web Analytics",
+              "Search Engine Optimization",
             ].map((service, index) => (
               <div
                 key={index}
@@ -304,7 +309,7 @@ export default function ServicesPage() {
             Ready to Get Started?
           </h2>
           <p className="text-blue-100 text-lg mb-8">
-            Contact us today to discuss your security needs and get a customized
+            Contact us today to discuss your web development needs and get a customized
             solution
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">

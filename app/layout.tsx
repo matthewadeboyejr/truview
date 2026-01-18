@@ -15,9 +15,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Megastone - Cybersecurity Solutions",
+  title: "Truview Digitals - Professional Web & Web App Development",
   description:
-    "Protecting businesses from cyber threats with cutting-edge security solutions. Expert cybersecurity services including penetration testing, vulnerability assessment, and 24/7 monitoring.",
+    "Building modern websites and web applications for businesses. Expert web development services including custom websites, web applications, e-commerce solutions, and digital transformation.",
 };
 
 export default function RootLayout({

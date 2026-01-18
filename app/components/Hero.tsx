@@ -73,14 +73,13 @@ const Hero = () => {
               className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl 2xl:text-9xl font-bold text-white leading-tight"
               variants={itemVariants}
             >
-              Cyber Solutions For Your Security
+              Professional Web Solutions For Your Business
             </motion.h1>
             <motion.p
               className="text-white/90 mt-4 sm:mt-6 text-base sm:text-lg md:text-xl max-w-2xl mx-auto md:mx-0"
               variants={itemVariants}
             >
-              Team of Cybersecurity Experts Who Are Dedicated to Helping You
-              protect your business from cyber threats.
+              Expert team of web developers dedicated to building modern websites and web applications that drive your business forward.
             </motion.p>
             <motion.div
               className="mt-6 sm:mt-8 flex justify-center md:justify-start"

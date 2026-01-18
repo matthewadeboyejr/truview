@@ -8,8 +8,8 @@ export default function AboutPage() {
           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
         </svg>
       ),
-      title: "Security First",
-      description: "We prioritize your security above all else, implementing the most advanced protection measures.",
+      title: "Quality First",
+      description: "We prioritize quality and excellence in every project, delivering websites and applications that exceed expectations.",
     },
     {
       icon: (
@@ -27,7 +27,7 @@ export default function AboutPage() {
         </svg>
       ),
       title: "Innovation",
-      description: "We stay ahead of threats by continuously evolving our methods and technologies.",
+      description: "We stay ahead of trends by continuously evolving our skills and adopting the latest web technologies.",
     },
     {
       icon: (
@@ -41,10 +41,7 @@ export default function AboutPage() {
   ];
 
   const team = [
-    { name: "John Smith", role: "CEO & Founder", image: "JS" },
-    { name: "Sarah Johnson", role: "Chief Security Officer", image: "SJ" },
-    { name: "Michael Chen", role: "Head of Operations", image: "MC" },
-    { name: "Emily Davis", role: "Lead Security Analyst", image: "ED" },
+    { name: "Matthew Adeboye", role: "Lead Developer", image: "MA" },
   ];
 
   return (
@@ -63,10 +60,10 @@ export default function AboutPage() {
         </div>
         <div className="relative z-10 text-center px-4 max-w-4xl mx-auto">
           <h1 className="text-5xl md:text-7xl font-bold text-white mb-6">
-            About Megastone
+            About Truview Digitals
           </h1>
           <p className="text-xl md:text-2xl text-blue-100">
-            Protecting businesses from cyber threats with cutting-edge security solutions
+            Building modern websites and web applications for businesses with professional development solutions
           </p>
         </div>
       </section>
@@ -80,39 +77,37 @@ export default function AboutPage() {
                 Our Mission
               </span>
               <h2 className="text-4xl md:text-5xl font-bold text-blue-900 mb-6">
-                Securing Your Digital Future
+                Building Your Digital Presence
               </h2>
               <p className="text-lg text-gray-700 mb-4 leading-relaxed">
-                At Megastone, we are dedicated to providing world-class cybersecurity
-                solutions that protect your business from evolving digital threats. With
-                over a decade of experience, we've built a reputation for excellence,
-                innovation, and unwavering commitment to our clients' security.
+                At Truview Digitals, we are dedicated to providing world-class web and web-app development
+                services that help your business thrive in the digital world. With years of experience, we've built a reputation for excellence,
+                innovation, and unwavering commitment to our clients' success.
               </p>
               <p className="text-lg text-gray-700 leading-relaxed">
-                Our mission is simple: to make cybersecurity accessible, effective, and
-                reliable for businesses of all sizes. We combine advanced technology with
-                expert knowledge to deliver comprehensive protection that gives you peace
-                of mind.
+                Our mission is simple: to make professional web development accessible, effective, and
+                reliable for businesses of all sizes. We combine modern technology with
+                expert craftsmanship to deliver websites and applications that drive growth and engagement.
               </p>
             </div>
             <div className="relative">
               <div className="bg-gradient-to-br from-blue-600 to-blue-800 rounded-2xl p-8 shadow-2xl">
                 <div className="grid grid-cols-2 gap-6">
                   <div className="text-center">
-                    <div className="text-4xl font-bold text-white mb-2">500+</div>
-                    <div className="text-blue-100 text-sm">Clients Protected</div>
+                    <div className="text-4xl font-bold text-white mb-2">50+</div>
+                    <div className="text-blue-100 text-sm">Websites Built</div>
                   </div>
                   <div className="text-center">
-                    <div className="text-4xl font-bold text-white mb-2">10+</div>
+                    <div className="text-4xl font-bold text-white mb-2">5+</div>
                     <div className="text-blue-100 text-sm">Years Experience</div>
                   </div>
                   <div className="text-center">
-                    <div className="text-4xl font-bold text-white mb-2">99.9%</div>
-                    <div className="text-blue-100 text-sm">Uptime Guarantee</div>
+                    <div className="text-4xl font-bold text-white mb-2">100%</div>
+                    <div className="text-blue-100 text-sm">Client Satisfaction</div>
                   </div>
                   <div className="text-center">
-                    <div className="text-4xl font-bold text-white mb-2">24/7</div>
-                    <div className="text-blue-100 text-sm">Support Available</div>
+                    <div className="text-4xl font-bold text-white mb-2">50+</div>
+                    <div className="text-blue-100 text-sm">Web Apps Delivered</div>
                   </div>
                 </div>
               </div>
@@ -163,14 +158,14 @@ export default function AboutPage() {
               Our Team
             </span>
             <h2 className="text-4xl md:text-5xl font-bold text-blue-900 mb-4">
-              Meet the Experts
+              Meet the Expert
             </h2>
             <p className="text-gray-600 text-lg max-w-2xl mx-auto">
-              A team of certified professionals dedicated to your security
+              A skilled professional dedicated to building your digital presence
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div className="flex justify-center">
             {team.map((member, index) => (
               <div
                 key={index}
@@ -196,7 +191,7 @@ export default function AboutPage() {
             Ready to Work With Us?
           </h2>
           <p className="text-blue-100 text-lg mb-8">
-            Let's discuss how we can protect your business from cyber threats
+            Let's discuss how we can build your website or web application
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a
